@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ilabour Link – Workers</title>
+    <meta
+      name="description"
+      content="View worker profiles with skills and availability in a clean card layout."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <!-- Navigation -->
+      <header class="navbar">
+        <div class="navbar-inner">
+          <a href="index.html" class="navbar-logo">Ilabour <span>Link</span></a>
+          <nav class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="jobs.html" class="nav-link">Jobs</a>
+            <a href="workers.html" class="nav-link nav-link-active">Workers</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="auth.html" class="nav-link">Login</a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main content -->
+      <main class="main-content">
+        <section class="section">
+          <div class="page-kicker">Workers</div>
+          <h1 class="page-title page-title-large">Local worker profiles</h1>
+          <p class="page-subtitle">
+            Worker cards highlight skills and availability, showing how employers might
+            shortlist suitable workers in a simple interface.
+          </p>
+
+          <div class="cards-grid cards-grid-2" style="margin-top: 18px">
+            <!-- Original workers -->
+            <article class="card">
+              <h2 class="card-title">Ravi Kumar</h2>
+              <p class="job-meta">Skill: Plumbing</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: View Profile shows a sample alert message.
+                </span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Ravi Kumar"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Anita Sharma</h2>
+              <p class="job-meta">Skill: Electrical</p>
+              <p class="worker-status worker-status-busy">Status: Busy</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: View Profile shows a sample alert message.
+                </span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Anita Sharma"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Mohammed Ali</h2>
+              <p class="job-meta">Skill: Masonry</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: View Profile shows a sample alert message.
+                </span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Mohammed Ali"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Sanjay Patel</h2>
+              <p class="job-meta">Skill: General Construction</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: View Profile shows a sample alert message.
+                </span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Sanjay Patel"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <!-- Extra workers -->
+            <article class="card">
+              <h2 class="card-title">Priya Singh</h2>
+              <p class="job-meta">Skill: Housekeeping</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Priya Singh"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Rahul Verma</h2>
+              <p class="job-meta">Skill: Driving</p>
+              <p class="worker-status worker-status-busy">Status: Busy</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Rahul Verma"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Sunil Kumar</h2>
+              <p class="job-meta">Skill: Painting</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Sunil Kumar"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Lata Devi</h2>
+              <p class="job-meta">Skill: Cleaning</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Lata Devi"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Manoj Yadav</h2>
+              <p class="job-meta">Skill: Carpentry</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Manoj Yadav"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Saira Banu</h2>
+              <p class="job-meta">Skill: Tailoring</p>
+              <p class="worker-status worker-status-busy">Status: Busy</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Saira Banu"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Imran Khan</h2>
+              <p class="job-meta">Skill: Welding</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Imran Khan"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Deepa Joshi</h2>
+              <p class="job-meta">Skill: Childcare</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Deepa Joshi"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Rohit Singh</h2>
+              <p class="job-meta">Skill: Security</p>
+              <p class="worker-status worker-status-busy">Status: Busy</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Rohit Singh"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Kavita Nair</h2>
+              <p class="job-meta">Skill: Reception</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Kavita Nair"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Arjun Mehta</h2>
+              <p class="job-meta">Skill: General Labour</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Arjun Mehta"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Meena Reddy</h2>
+              <p class="job-meta">Skill: Cooking</p>
+              <p class="worker-status worker-status-available">Status: Available</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-outline btn-small"
+                  type="button"
+                  data-worker-name="Meena Reddy"
+                >
+                  View Profile
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+    
+      </main>
+    </div>
+  </body>
+</html>

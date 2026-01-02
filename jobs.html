@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ilabour Link – Jobs</title>
+    <meta
+      name="description"
+      content="View job listings for local workers in a structured, card-based layout."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <!-- Navigation -->
+      <header class="navbar">
+        <div class="navbar-inner">
+          <a href="index.html" class="navbar-logo">Ilabour <span>Link</span></a>
+          <nav class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="jobs.html" class="nav-link nav-link-active">Jobs</a>
+            <a href="workers.html" class="nav-link">Workers</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="auth.html" class="nav-link">Login</a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main content -->
+      <main class="main-content">
+        <section class="section">
+          <div class="page-kicker">Jobs</div>
+          <h1 class="page-title page-title-large">Available roles</h1>
+          <p class="page-subtitle">
+            Structured job cards illustrate how employers might explore local workers for daily
+            and short-term work, with simple Apply interactions.
+          </p>
+
+          <!-- Static filter chips (visual only) -->
+          <div style="margin-top: 16px; margin-bottom: 8px">
+            <span class="helper-text">Work type (visual only):</span>
+            <div style="margin-top: 8px; display: flex; gap: 8px; flex-wrap: wrap">
+              <button type="button" class="btn btn-outline btn-small">Daily</button>
+              <button type="button" class="btn btn-outline btn-small">Short-term</button>
+              <button type="button" class="btn btn-outline btn-small">Night shift</button>
+              <button type="button" class="btn btn-outline btn-small">Contract</button>
+            </div>
+          </div>
+
+          <!-- Jobs grid -->
+          <div class="cards-grid cards-grid-2" style="margin-top: 18px">
+            <!-- Core jobs -->
+            <article class="card">
+              <h2 class="card-title">Plumber</h2>
+              <p class="job-meta">Bangalore – Indiranagar</p>
+              <p class="job-type">Daily · On-site</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: clicking Apply shows a confirmation message.
+                </span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Plumber"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Electrician</h2>
+              <p class="job-meta">Hyderabad – Madhapur</p>
+              <p class="job-type">Short-term · 2 weeks</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: clicking Apply shows a confirmation message.
+                </span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Electrician"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Construction Helper</h2>
+              <p class="job-meta">Mumbai – Andheri East</p>
+              <p class="job-type">Daily · On-site</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: clicking Apply shows a confirmation message.
+                </span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Construction Helper"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Warehouse Loader</h2>
+              <p class="job-meta">Chennai – Guindy</p>
+              <p class="job-type">Night shift · Contract</p>
+              <div class="card-footer">
+                <span class="helper-text">
+                  Demo only: clicking Apply shows a confirmation message.
+                </span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Warehouse Loader"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <!-- Extra jobs to make page scroll -->
+            <article class="card">
+              <h2 class="card-title">Painter</h2>
+              <p class="job-meta">Pune – Kothrud</p>
+              <p class="job-type">Short-term · 5 days</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Painter"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Driver (Light Vehicle)</h2>
+              <p class="job-meta">Delhi – Dwarka</p>
+              <p class="job-type">Daily · Day shift</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Driver (Light Vehicle)"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Housekeeping Staff</h2>
+              <p class="job-meta">Kolkata – Salt Lake</p>
+              <p class="job-type">Contract · 1 month</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Housekeeping Staff"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Security Guard</h2>
+              <p class="job-meta">Ahmedabad – SG Highway</p>
+              <p class="job-type">Night shift · Contract</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Security Guard"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Office Helper</h2>
+              <p class="job-meta">Bangalore – Whitefield</p>
+              <p class="job-type">Daily · Day shift</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Office Helper"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Data Entry Assistant</h2>
+              <p class="job-meta">Pune – Hinjawadi</p>
+              <p class="job-type">Short-term · 10 days</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Data Entry Assistant"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Gardener</h2>
+              <p class="job-meta">Hyderabad – Gachibowli</p>
+              <p class="job-type">Daily · Morning shift</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Gardener"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Café Helper</h2>
+              <p class="job-meta">Mumbai – Bandra West</p>
+              <p class="job-type">Contract · 3 months</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Café Helper"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Store Assistant</h2>
+              <p class="job-meta">Delhi – Karol Bagh</p>
+              <p class="job-type">Daily · Full day</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Store Assistant"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Packing Staff</h2>
+              <p class="job-meta">Chennai – Ambattur</p>
+              <p class="job-type">Short-term · 15 days</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Packing Staff"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Front Desk Assistant</h2>
+              <p class="job-meta">Kolkata – Park Street</p>
+              <p class="job-type">Contract · 6 months</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Front Desk Assistant"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2 class="card-title">Delivery Partner</h2>
+              <p class="job-meta">Multiple locations</p>
+              <p class="job-type">Flexible · Daily payout</p>
+              <div class="card-footer">
+                <span class="helper-text">Demo only interaction.</span>
+                <button
+                  class="btn btn-primary btn-small"
+                  type="button"
+                  data-job-title="Delivery Partner"
+                >
+                  Apply
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+       
+      </main>
+    </div>
+  </body>
+</html>

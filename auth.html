@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ilabour Link – Login & Signup</title>
+    <meta
+      name="description"
+      content="Basic login and signup screens for the Ilabour Link frontend prototype."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <!-- Navigation -->
+      <header class="navbar">
+        <div class="navbar-inner">
+          <a href="index.html" class="navbar-logo">Ilabour <span>Link</span></a>
+          <nav class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="jobs.html" class="nav-link">Jobs</a>
+            <a href="workers.html" class="nav-link">Workers</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="auth.html" class="nav-link nav-link-active">Login</a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main content -->
+      <main class="main-content">
+        <section class="section">
+          <div class="page-kicker">Access</div>
+          <h1 class="page-title page-title-large">Login & Signup (Demo Only)</h1>
+          <p class="page-subtitle">
+            These screens demonstrate how a basic login and signup flow could look in a
+            frontend-only prototype. No data is stored and there is no backend connection.
+          </p>
+
+          <div class="auth-layout">
+            <!-- Login card -->
+            <div class="auth-card">
+              <h2 class="auth-title">Login</h2>
+              <p class="auth-subtitle">
+                Enter your email and password to simulate a login action.
+              </p>
+
+              <form id="login-form">
+                <div class="form-field">
+                  <label class="form-label" for="login-email">Email</label>
+                  <input
+                    id="login-email"
+                    type="email"
+                    class="form-input"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="login-password">Password</label>
+                  <input
+                    id="login-password"
+                    type="password"
+                    class="form-input"
+                    placeholder="Minimum 6 characters"
+                    required
+                  />
+                  <div class="form-helper">
+                    For demo purposes, any non-empty email and a password with at least 6
+                    characters will show a success message.
+                  </div>
+                </div>
+                <div id="login-error" class="form-error"></div>
+
+                <button class="btn btn-primary" type="submit" style="margin-top: 10px">
+                  Login
+                </button>
+              </form>
+            </div>
+
+            <!-- Signup card -->
+            <div class="auth-card">
+              <h2 class="auth-title">Signup</h2>
+              <p class="auth-subtitle">
+                Create a demo account to illustrate a simple registration form.
+              </p>
+
+              <form id="signup-form">
+                <div class="form-field">
+                  <label class="form-label" for="signup-name">Full name</label>
+                  <input
+                    id="signup-name"
+                    type="text"
+                    class="form-input"
+                    placeholder="Worker or employer name"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="signup-email">Email</label>
+                  <input
+                    id="signup-email"
+                    type="email"
+                    class="form-input"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="signup-password">Password</label>
+                  <input
+                    id="signup-password"
+                    type="password"
+                    class="form-input"
+                    placeholder="Minimum 6 characters"
+                    required
+                  />
+                  <div class="form-helper">
+                    This is a visual-only flow: the project demonstrates form layout and basic
+                    validation, not real authentication.
+                  </div>
+                </div>
+                <div id="signup-error" class="form-error"></div>
+
+                <button class="btn btn-primary" type="submit" style="margin-top: 10px">
+                  Sign up
+                </button>
+              </form>
+            </div>
+          </div>
+
+          
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
